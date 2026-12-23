@@ -1,0 +1,239 @@
+{
+  "generated_at": "2026-12-11T17:53:56.931Z",
+  "card": "#6",
+  "totals": {
+    "files": 38,
+    "bytes": 108352,
+    "lines": 2077
+  },
+  "files": [
+    {
+      "path": "files/algorithm-golf-starter/README.md",
+      "bytes": 2456,
+      "lines": 26,
+      "sha256": "238967a73ac5a66c428dc83ecc3b76bc08c56a1c99e98058e065b895aa5a10f5"
+    },
+    {
+      "path": "files/algorithm-golf-starter/main.js",
+      "bytes": 1048,
+      "lines": 22,
+      "sha256": "569f99e76dc00ae41e568557261d0141dede6cf243c884066c44ec4419a26116"
+    },
+    {
+      "path": "files/algorithm-golf-starter/scorer.mjs",
+      "bytes": 1429,
+      "lines": 33,
+      "sha256": "9794ecc50a1d86cabf0132205dcc6fccbe0e5d364f8c655a33a1eb71f28a2ff1"
+    },
+    {
+      "path": "files/algorithm-golf-starter/selftest.mjs",
+      "bytes": 1932,
+      "lines": 51,
+      "sha256": "b833426f71cb81c884a39c90a41ce0a3f1602a0642a67b3775591e5aa52e2fdf"
+    },
+    {
+      "path": "files/algorithm-golf-starter/size-check.mjs",
+      "bytes": 3051,
+      "lines": 58,
+      "sha256": "5c456a643a9af86ce52972f65922390387903c26a247d9eb15e4d572ae059e11"
+    },
+    {
+      "path": "files/algorithm-golf-starter/solver.js",
+      "bytes": 3036,
+      "lines": 84,
+      "sha256": "b23f0d19fb1ce9e341c1d7391ffcc43e4b5f074494c4b62fa5ea0bc60ccadb7e"
+    },
+    {
+      "path": "files/coverage-check.mjs",
+      "bytes": 2317,
+      "lines": 38,
+      "sha256": "b4ad73b01962d6c7baffb21cc5c754e188642b83a7f955ddeb2fa5cb82758224"
+    },
+    {
+      "path": "files/fresh-copy-check.mjs",
+      "bytes": 2121,
+      "lines": 45,
+      "sha256": "e4c3d2255095e043052124109401a0e5aa0dad01be2ef8aa0eda0e2bd821ee0a"
+    },
+    {
+      "path": "files/game-design-starter/README.md",
+      "bytes": 1876,
+      "lines": 21,
+      "sha256": "cdf6cf95186f1492088f304bff881d53a952b5d7eb5cc6d7d9f20fb328df0a17"
+    },
+    {
+      "path": "files/game-design-starter/art.js",
+      "bytes": 4729,
+      "lines": 89,
+      "sha256": "1bcb7bc23fdcadf1f4652828363ac2d954fc693422233344917b1654d0b0e9f9"
+    },
+    {
+      "path": "files/game-design-starter/game-check.mjs",
+      "bytes": 2500,
+      "lines": 51,
+      "sha256": "e007cf173d6887d79295c120b5858aef7100af4b38e386bdcf42bf2782490411"
+    },
+    {
+      "path": "files/game-design-starter/index.html",
+      "bytes": 408,
+      "lines": 15,
+      "sha256": "acb59ac32739475e60f706fb64b2806b1e5ce780270f3df68cdf293c5ce356e4"
+    },
+    {
+      "path": "files/game-design-starter/logic.js",
+      "bytes": 2460,
+      "lines": 64,
+      "sha256": "162bda8a686cc4dce33a60d055c360de9dd4a3a7fa6ad55f77021d8a0f9d7ec0"
+    },
+    {
+      "path": "files/game-design-starter/main.js",
+      "bytes": 2713,
+      "lines": 65,
+      "sha256": "a33377fdcec8676d5d73c6529c10acfa6fea198a185dcebbbaa21f0da59cf014"
+    },
+    {
+      "path": "files/game-design-starter/selftest.mjs",
+      "bytes": 1953,
+      "lines": 52,
+      "sha256": "496a67b81a1f171933b2abc6b6b4bca99df884aed970cf0b119e1b4ef564fb3f"
+    },
+    {
+      "path": "files/hygiene-check.mjs",
+      "bytes": 2620,
+      "lines": 54,
+      "sha256": "fba6f3a3bed2f4d491dfe0b7a2d4252e4b5d0f6cece7645c61ef7b5d94514557"
+    },
+    {
+      "path": "files/integrity-check.mjs",
+      "bytes": 2096,
+      "lines": 44,
+      "sha256": "b22b7679b6fa318f5bb516c551fc81095ae161993b3166dca5f4dd144fdfa4fc"
+    },
+    {
+      "path": "files/make-manifest.mjs",
+      "bytes": 2947,
+      "lines": 69,
+      "sha256": "2088e70428f50d3b6f6ecae61cbb48e0c66543c142b153468e336892e8528004"
+    },
+    {
+      "path": "files/ml-quant-starter/README.md",
+      "bytes": 1970,
+      "lines": 27,
+      "sha256": "00e778f6f7a2376bcd60b7460ba2105ee7849dc953f3afd37dd9f005a5d6a49f"
+    },
+    {
+      "path": "files/ml-quant-starter/ledger.js",
+      "bytes": 3225,
+      "lines": 72,
+      "sha256": "d3427709a1aabd7e83a826f7e3e5c6fd338198e5d807c3f661899ec6eb3abc4c"
+    },
+    {
+      "path": "files/ml-quant-starter/ml-check.mjs",
+      "bytes": 2641,
+      "lines": 59,
+      "sha256": "4fbb7419471cd2cc7d329eec785af4226f1fce0e24fadbc77a516a5d60238ea6"
+    },
+    {
+      "path": "files/ml-quant-starter/model.js",
+      "bytes": 5639,
+      "lines": 125,
+      "sha256": "cafdc045e1d274ce13efac85412485a37d55c417e505b21cde27780775847b70"
+    },
+    {
+      "path": "files/ml-quant-starter/selftest.mjs",
+      "bytes": 3510,
+      "lines": 69,
+      "sha256": "f6f8132505d837402eaa55a1e47f6b7db5dfe84a0639aa356164124f3c40bb6a"
+    },
+    {
+      "path": "files/pre-review.mjs",
+      "bytes": 2728,
+      "lines": 47,
+      "sha256": "e6cb0384feebf37041a302804405bb9a52269870c5afd128483891961f2ac0aa"
+    },
+    {
+      "path": "files/review-pack.mjs",
+      "bytes": 2228,
+      "lines": 45,
+      "sha256": "a36018fa8a221491455df23e84a581be76b88e6c050a8ae9fc70a2bad9a22745"
+    },
+    {
+      "path": "files/run-all-selftests.sh",
+      "bytes": 950,
+      "lines": 25,
+      "sha256": "02fdb8fa6e920d4df3108ff3d1291bce69dd90e433dfbd163605c68b543d307b"
+    },
+    {
+      "path": "files/sponsor-growth-starter/README.md",
+      "bytes": 2204,
+      "lines": 30,
+      "sha256": "4ba1601c7fa1de76a108b97b2fb73fe8f7dd13b0a1eb1fb00f81ecda79ee3598"
+    },
+    {
+      "path": "files/sponsor-growth-starter/economics.js",
+      "bytes": 4537,
+      "lines": 81,
+      "sha256": "d5b8a0320408dabfd236220e3dff2fc8a3593d8ad6e2020e19033b88e5ba3947"
+    },
+    {
+      "path": "files/sponsor-growth-starter/selftest.mjs",
+      "bytes": 3452,
+      "lines": 64,
+      "sha256": "b611e1ebaad42280386bf00a5836727940f01da82b554146659574da18c9d219"
+    },
+    {
+      "path": "files/sponsor-growth-starter/sponsor-check.mjs",
+      "bytes": 2805,
+      "lines": 64,
+      "sha256": "429ace8820c208462309fdd8e7661c51c5d747fabd54381e1840db78f87b0963"
+    },
+    {
+      "path": "files/sponsor-growth-starter/validate.js",
+      "bytes": 3628,
+      "lines": 60,
+      "sha256": "90c58ce0600ac59048202365865dfcf7e364d004f8a0a74a14f44da2deac10bb"
+    },
+    {
+      "path": "files/track-starters-README.md",
+      "bytes": 3654,
+      "lines": 17,
+      "sha256": "746c90a7d56165c0562047d255109a6fc2e9979c6de93491463c8cf9d8f1c956"
+    },
+    {
+      "path": "files/visual-editorial-starter/README.md",
+      "bytes": 2404,
+      "lines": 35,
+      "sha256": "898804582fa23d857034a63f7810c6bed30eecea8e79fcfdae4b7d46b461424c"
+    },
+    {
+      "path": "files/visual-editorial-starter/charts.js",
+      "bytes": 6110,
+      "lines": 94,
+      "sha256": "246910f6e94d7c3c0c7e04738e16d78c252e0a0017835f9df38fe3ae1757bba2"
+    },
+    {
+      "path": "files/visual-editorial-starter/index.html",
+      "bytes": 4904,
+      "lines": 85,
+      "sha256": "416561ee4419411834b1c4345089a3b2bd1f770aa415a487eefca72fb87e8143"
+    },
+    {
+      "path": "files/visual-editorial-starter/selftest.mjs",
+      "bytes": 3029,
+      "lines": 50,
+      "sha256": "3998543dc846b6fa867521cdbbc7c9c6642fdb89c319a68b0149293bc6c4bdbf"
+    },
+    {
+      "path": "files/visual-editorial-starter/validate.js",
+      "bytes": 2593,
+      "lines": 52,
+      "sha256": "46bdcdbbf782a92e6e9a7f8f74ec24f93222a2cd8631b1047d99dcb511d743b1"
+    },
+    {
+      "path": "files/visual-editorial-starter/visual-check.mjs",
+      "bytes": 4449,
+      "lines": 95,
+      "sha256": "4b31e91f4435880a57c12ad8ef71141fc79bc43ce91d163a2c4d51faf4beba61"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+<!doctype html>
+<!-- visual-editorial 起手模板：HTML/CSS Grid 报刊版式，1200x1600 锁定画布。
+     无外部 CDN 字体/脚本（离线兜底）；数据由 charts.js/validate.js 注入，
+     本文件是版式骨架示例，正式场把示例文案换成已核查当日新闻（日期+来源）。
+     出图：无头浏览器锁 viewport 1200x1600，等 fontsReady()（3s 兜底）后截图，
+     再用 checkLayout 量 scrollHeight/bytes/svgCount，任一报错不交。 -->
+<html lang="zh"><head><meta charset="utf-8">
+<title>Editorial Starter</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { width: 1200px; height: 1600px; overflow: hidden; background: #f7f3ea; color: #1a1a1a;
+         font-family: 'Liberation Sans', 'DejaVu Sans', sans-serif; padding: 44px 52px; }
+  .masthead { text-align: center; border-bottom: 6px double #1a1a1a; padding-bottom: 14px; }
+  .masthead h1 { font-family: 'Playfair Display', Georgia, 'Liberation Serif', serif;
+                 font-size: 84px; letter-spacing: 2px; }
+  .dateline { display: flex; justify-content: space-between; font-size: 17px;
+              text-transform: uppercase; letter-spacing: 1.5px; padding-top: 10px; }
+  .grid { display: grid; grid-template-columns: 2fr 1fr; gap: 34px; margin-top: 30px; }
+  .kicker { color: #c00000; font-weight: 700; text-transform: uppercase;
+            letter-spacing: 2px; font-size: 18px; }
+  h2.headline { font-family: Georgia, 'Liberation Serif', serif; font-size: 58px;
+                line-height: 1.08; margin: 10px 0 14px; }
+  .byline { font-size: 16px; text-transform: uppercase; letter-spacing: 1px;
+            border-top: 1px solid #1a1a1a; border-bottom: 1px solid #1a1a1a; padding: 8px 0; }
+  .columns { column-count: 2; column-gap: 30px; column-rule: 1px solid #1a1a1a;
+             font-size: 19px; line-height: 1.45; margin-top: 18px; text-align: justify; }
+  .columns p { margin-bottom: 12px; }
+  .rail { border-left: 2px solid #1a1a1a; padding-left: 26px; }
+  .stat { border-top: 4px solid #c00000; padding: 12px 0 16px; }
+  .stat-num { font-family: Georgia, serif; font-size: 72px; font-weight: 700; color: #c00000; }
+  .stat-label { font-size: 15px; text-transform: uppercase; letter-spacing: 2px; }
+  figure { margin-top: 26px; }
+  figcaption { font-size: 15px; margin-top: 8px; }
+  .timeline-band { margin-top: 34px; border-top: 2px solid #1a1a1a; padding-top: 18px; }
+  .src { font-size: 14px; }
+</style></head>
+<body>
+  <header class="masthead">
+    <h1>THE DAILY LEDGER</h1>
+    <div class="dateline"><span id="date">—</span><span>示例版式 · 数据待注入</span><span>No. 001</span></div>
+  </header>
+  <main class="grid">
+    <article>
+      <div class="kicker">头条分类</div>
+      <h2 class="headline">头条标题占位：换成已核查当日新闻</h2>
+      <div class="byline">来源机构 · <span class="src">日期 YYYY-MM-DD</span></div>
+      <div class="columns" id="body"></div>
+      <figure id="chart-main"></figure>
+    </article>
+    <aside class="rail">
+      <div id="stats"></div>
+      <figure id="chart-side"></figure>
+    </aside>
+  </main>
+  <section class="timeline-band"><div id="timeline"></div></section>
+
+<script type="module">
+import { barChart, lineChart, timeline, statCallout } from './charts.js';
+import { validateNews, fontsReady } from './validate.js';
+
+// 示例数据仅演示管线；正式场先 validateNews(items,{today}) 为 [] 才许渲染
+const items = [{ title: '示例', date: new Date().toISOString().slice(0, 10), source: '示例来源' }];
+const errors = validateNews(items, { today: items[0].date });
+if (errors.length) document.body.dataset.errors = errors.join('; ');
+
+document.getElementById('date').textContent = items[0].date;
+document.getElementById('body').innerHTML =
+  '<p>正文栏：行长控制 45–75 字符、行高 1.45。正式内容必须逐条带日期与来源，'
+  + '旧闻冒充当日一票判负；无可靠当日数据源直接弃赛。</p>'.repeat(3);
+document.getElementById('stats').innerHTML =
+  statCallout('48', 'stories tracked') + statCallout('2+', 'svg graphics');
+document.getElementById('chart-main').innerHTML =
+  barChart([{ label: 'A', value: 12 }, { label: 'B', value: 30 }, { label: 'C', value: 21 }],
+           { highlight: 1 })
+  + '<figcaption>图：柱状对比（示例数据）</figcaption>';
+document.getElementById('chart-side').innerHTML =
+  lineChart([{ label: '一', value: 3 }, { label: '二', value: 7 }, { label: '三', value: 5 }])
+  + '<figcaption>图：趋势（示例数据）</figcaption>';
+document.getElementById('timeline').innerHTML =
+  timeline([{ date: '09:00', title: '事件一' }, { date: '13:00', title: '事件二' },
+            { date: '18:00', title: '事件三' }]);
+await fontsReady();
+document.body.dataset.ready = '1'; // 出图脚本等此标记 + checkLayout 全过再截图
+</script>
+</body></html>
